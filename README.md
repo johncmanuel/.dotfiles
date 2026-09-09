@@ -20,3 +20,7 @@ Example usage of stow:
 cd ~/.dotfiles
 stow stow
 ```
+
+## Credits
+
+Kun Chen for agentic engineering config: https://www.youtube.com/watch?v=iQyg-KypKAA
