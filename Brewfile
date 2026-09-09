@@ -11,32 +11,28 @@ brew 'lazygit' # TUI for git commands
 brew 'ripgrep' # fast grep
 brew 'gnupg' # tool for managing pgp keys
 brew 'pinentry-mac' # tool that allow GnuPG to read passphrases
-brew 'starship' # cross-shell prompt
 brew 'curl' # transfer data
 brew 'grep' # search text
 brew 'fzf' # fuzzy finder
 brew 'yt-dlp' # youtube-dl fork
 brew 'aria2' # download utility
 brew 'ffmpeg' # multimedia
-brew 'orbstack' # docker client for mac
 
 # Apps
 cask 'obsidian'
 cask 'spotify'
 cask 'discord'
 cask 'zoom'
-cask 'iterm2'
-cask 'iina' # for ani-cli
-cask 'paintbrush'
-cask 'scroll-reverser' # reverses scrolling direction for mice and touchpads
-cask 'insomnia' # http and graphql client
-cask 'devtoys' # lots of useful tools in this one
-cask 'eloston-chromium' # ungoogled chromium
-cask 'ngrok'
+cask 'ghostty'
+cask 'iina' 
+# cask 'scroll-reverser' # reverses scrolling direction for mice and touchpads
+cask 'ungoogled-chromium' # ungoogled chromium
 # cask 'calibre' # mainly for converting pdfs to epubs (and prob vice versa)
-cask 'onlyoffice' # office suite
 cask 'signal'
-cask 'rectangle' # window manager
+cask 'orbstack' # docker client for mac
+cask 'alt-tab'
+cask 'mos' # smooth mouse wheel scrolling, reverses scrolling direction for mice and touchpads
+cask 'stats'
 
 # Fonts
 cask 'font-jetbrains-mono'
