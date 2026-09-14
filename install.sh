@@ -70,15 +70,6 @@ setup_brew_dependencies() {
   fi
 }
 
-setup_agent_harnesses() {
-  agent_instructions="$HOME/.dotfiles/AGENTS.md"
-
-  mkdir -p "$HOME/.codex" "$HOME/.claude" "$HOME/.gemini"
-  ln -sfn "$agent_instructions" "$HOME/.codex/AGENTS.md"
-  ln -sfn "$agent_instructions" "$HOME/.claude/CLAUDE.md"
-  ln -sfn "$agent_instructions" "$HOME/.gemini/GEMINI.md"
-}
-
 main() {
   echo "Starting installation process..."
 
@@ -101,14 +92,13 @@ main() {
   echo "Setup config files with stow"
   cd "$HOME/.dotfiles" || exit 1
 
-  setup_agent_harnesses
-
   stow stow
   stow zsh
   stow git
   stow fastfetch
   stow nvim
   stow ripgrep
+  stow agents
 
   echo "Installation process completed!"
 }

@@ -1,0 +1,3 @@
+[submodule "agents/.agents/skills/ponytail"]
+	path = agents/.agents/skills/ponytail
+	url = https://github.com/DietrichGebert/ponytail
