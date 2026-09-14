@@ -92,6 +92,9 @@ main() {
   echo "Setup config files with stow"
   cd "$HOME/.dotfiles" || exit 1
 
+  echo "Initializing git submodules..."
+  git submodule update --init
+
   stow stow
   stow zsh
   stow git
