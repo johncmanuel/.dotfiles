@@ -30,6 +30,8 @@ alias reload='source ~/.zshrc'
 # This means no need to restart terminal to check changes.
 alias reload='source ~/.zshrc'
 
+export PATH=$PATH:~/zig-x86_64-macos-0.17.1
+
 . "$HOME/.local/bin/env"
 
 # Unity CLI
